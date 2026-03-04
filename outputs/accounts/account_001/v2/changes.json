@@ -1,0 +1,26 @@
+{
+    "emergency_definition": {
+        "from": [
+            "power outage",
+            "electrical fire",
+            "exposed live wiring"
+        ],
+        "to": [
+            "electrical fire",
+            "breaker panel failure"
+        ]
+    },
+    "call_transfer_rules.timeout_seconds": {
+        "from": 60,
+        "to": 90
+    },
+    "integration_constraints": {
+        "from": [
+            "Uses ServiceTrade platform",
+            "Do not auto-create certain emergency jobs"
+        ],
+        "to": [
+            "Do not auto-create ServiceTrade jobs for breaker panel failures"
+        ]
+    }
+}

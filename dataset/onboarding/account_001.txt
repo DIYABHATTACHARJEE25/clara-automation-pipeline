@@ -1,0 +1,11 @@
+During onboarding, we confirmed that emergency also includes breaker panel failure.
+
+All electrical fire-related emergencies must go directly to the dispatch extension.
+
+After-hours emergency transfer timeout should be increased to 90 seconds.
+
+If transfer fails after 90 seconds, Clara should apologize and inform the caller that dispatch will return the call within 10 minutes.
+
+Non-emergency requests after hours should be collected and confirmed for next business day scheduling.
+
+We never want Clara to create ServiceTrade jobs for breaker panel failures.

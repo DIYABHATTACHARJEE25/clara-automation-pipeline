@@ -1,0 +1,24 @@
+
+Hi, this is Ben from Ben’s Electric Solutions.
+company name Electric Solutions
+We’re an electrical service company serving commercial buildings.
+
+We handle electrical repairs, panel upgrades, emergency power issues, and inspections.
+
+Our business hours are Monday through Friday from 8 am to 6 pm.
+Our timezone is Eastern Time.
+
+An emergency for us would be:
+- Power outage in a commercial facility
+- Electrical fire risk
+- Exposed live wiring
+
+During business hours, emergency calls should be transferred directly to our dispatch team.
+
+After hours, emergency calls should be routed to our on-call technician phone tree.
+
+Non-emergency service requests can be collected and scheduled during business hours.
+
+Transfer timeout should be 60 seconds.
+
+We use ServiceTrade, but we do not want Clara to automatically create emergency jobs for electrical fire cases.
